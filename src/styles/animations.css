@@ -1,0 +1,39 @@
+/* MARK: src/styles/animations.css */
+@keyframes parallax-slow {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes parallax-medium {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-40px);
+  }
+}
+
+@keyframes parallax-fast {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-60px);
+  }
+}
+
+.animate-parallax-slow {
+  animation: parallax-slow 20s linear infinite alternate;
+}
+
+.animate-parallax-medium {
+  animation: parallax-medium 15s linear infinite alternate;
+}
+
+.animate-parallax-fast {
+  animation: parallax-fast 10s linear infinite alternate;
+}
